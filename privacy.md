@@ -1,6 +1,6 @@
 # Go-Kart Hippo Privacy Policy
 
-**Last updated:** November 9, 2026
+**Last updated:** December 3, 2026
 
 YETZER Investment Group LLC ("we," "us," or "our") operates the Go-Kart Hippo mobile application ("Go-Kart Hippo" or "the app"). This policy explains what information Go-Kart Hippo collects, how it's used, who it's shared with, and the choices you have over your data.
 
@@ -42,7 +42,9 @@ When you choose to send one, Go-Kart Hippo emails the recipient on your behalf: 
 
 **Information collected automatically.** Go-Kart Hippo uses Sentry (sentry.io), a third-party crash-reporting service, to receive notifications when the app crashes or errors. Sentry receives technical information about the crash (device type, operating system version, the line of code that failed). Sentry does not receive your name or email address, and we do not link crashes to your account.
 
-**Our website.** Our website, gokarthippo.com, uses Cloudflare Web Analytics to count page visits and measure how quickly pages load. It sets no cookies and does not identify you or follow you across other websites.
+**Our website.** Our website, gokarthippo.com, uses Cloudflare Web Analytics to count page visits and measure how quickly pages load. It sets no cookies and does not identify you or follow you across other websites. If you then create an account, the link you arrived by is kept with it, as described under *How you found us*.
+
+**How you found us.** When you create a provider account, we keep a short note of how you arrived: whether you signed up on the web, an iPhone or an Android phone, and when. If you came from our website, we also keep the name of the site that sent you there (only its name, such as google.com), the first page of our website you opened, and any campaign tags in the link you followed, which tell us which of our own posts or advertisements it came from. It is saved once, when your account is created, and never added to. We use it only to count, in total, how people find Go-Kart Hippo. It is not shared with anyone, not used to show you ads, and it is deleted with your account.
 
 ## How we use this information
 
@@ -52,8 +54,9 @@ We use the information to:
 - Diagnose crashes and bugs through Sentry
 - Send you transactional messages tied to your account (such as deletion confirmations)
 - Answer your questions in Ask Vis, if you turn it on, and keep its daily and monthly limits
+- Count, in total, how people find Go-Kart Hippo, so we know which of our own posts and advertising work
 
-We do not use your information for advertising. We do not profile you, build behavioral models, or sell your information to anyone, ever.
+We do not use your information to advertise to you. We do not profile you, build behavioral models, or sell your information to anyone, ever.
 
 ## Who we share information with
 

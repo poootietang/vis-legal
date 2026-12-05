@@ -1,6 +1,6 @@
 # Go-Kart Hippo Privacy Policy
 
-**Last updated:** December 3, 2026
+**Last updated:** December 5, 2026
 
 YETZER Investment Group LLC ("we," "us," or "our") operates the Go-Kart Hippo mobile application ("Go-Kart Hippo" or "the app"). This policy explains what information Go-Kart Hippo collects, how it's used, who it's shared with, and the choices you have over your data.
 
@@ -46,6 +46,8 @@ When you choose to send one, Go-Kart Hippo emails the recipient on your behalf: 
 
 **How you found us.** When you create a provider account, we keep a short note of how you arrived: whether you signed up on the web, an iPhone or an Android phone, and when. If you came from our website, we also keep the name of the site that sent you there (only its name, such as google.com), the first page of our website you opened, and any campaign tags in the link you followed, which tell us which of our own posts or advertisements it came from. It is saved once, when your account is created, and never added to. We use it only to count, in total, how people find Go-Kart Hippo. It is not shared with anyone, not used to show you ads, and it is deleted with your account.
 
+**Emails about Go-Kart Hippo.** If you enter your email in the "Not ready yet?" box on our website, we keep your email address, the kinds of work you told us you do, and the same short note of how you found our website (the site that sent you, the first page you opened and any campaign tags). We use them only to send you emails about Go-Kart Hippo, which go out through Resend, and every one has an unsubscribe link. We keep your address and answers until you unsubscribe. After that we keep only your email address, marked as unsubscribed, so that we never email you again. To stop the box being misused, it also keeps a scrambled form of your connection's address and of your email for one hour.
+
 ## How we use this information
 
 We use the information to:
@@ -55,8 +57,9 @@ We use the information to:
 - Send you transactional messages tied to your account (such as deletion confirmations)
 - Answer your questions in Ask Vis, if you turn it on, and keep its daily and monthly limits
 - Count, in total, how people find Go-Kart Hippo, so we know which of our own posts and advertising work
+- Send you emails about Go-Kart Hippo, only if you asked for them in the box on our website
 
-We do not use your information to advertise to you. We do not profile you, build behavioral models, or sell your information to anyone, ever.
+Apart from the emails you ask for on our website, we do not use your information to advertise to you. We do not profile you, build behavioral models, or sell your information to anyone, ever.
 
 ## Who we share information with
 
@@ -73,7 +76,7 @@ We share information only with the following service providers, and only to the 
 - When you sign in, sign up or reset your password, Cloudflare Turnstile checks that you are a person and not an automated program. It reads technical details of your connection and device, such as your IP address and browser details, not your name or email, and Cloudflare does not use them for advertising.
 - Twilio (twilio.com) holds a phone number for a future feature. The app does not use it today, and no message has been sent through it.
 - Google (google.com) provides address autocomplete. When you type a client's street address, what you type is sent to Google Places to suggest and confirm it. This means a client's street address (typed by you, about a person who has not agreed to anything with Google) is sent to Google. Google also works out the arrival time when you tap Send ETA: your position at that moment and your client's address are sent to Google to calculate one driving route. We keep only Google's identifier for the address (a place ID), not your position or the route. On an Android phone, Google's Firebase Cloud Messaging also delivers the notifications you've switched on.
-- Resend (resend.com) delivers the emails you send to your clients.
+- Resend (resend.com) delivers the emails you send to your clients. It also sends the emails about Go-Kart Hippo you asked for on our website, and for those it receives your email address and the kinds of work you told us you do.
 - Anthropic (anthropic.com) writes Vis's answers when you use Ask Vis. What it receives is described under *Ask Vis* below.
 - ElevenLabs (elevenlabs.io) turns Vis's answers into speech when you turn on Vis's voice. What it receives is described under *Ask Vis* below.
 - Stripe (stripe.com) processes subscription payments and gift purchases. If you set up a payout account so clients can pay you through Go-Kart Hippo, you enter your identity and bank details into Stripe's own form; those details go to Stripe and not to us, and we store only your bank's name and the last four digits of the account. A client can pay your bills by card or bank account, and can save one to the Wallet in her account. She enters it in Stripe's own form inside the app, so the details go to Stripe and never to us. We keep only Stripe's reference to each card or bank account, which one she chose as her default, whether she turned on automatic payment, and when she agreed to save it. The brand and last four digits her Wallet shows are read from Stripe each time, not kept by us. When she pays a provider, Stripe keeps a copy on that provider's Stripe account, so his next bill can use it.
@@ -130,6 +133,8 @@ If you delete your account, your data enters a 7-day cool-down period during whi
 
 - **A provider account:** all of your provider account data, client records, appointments, invoices, notes and Ask Vis records are permanently deleted from our database, and your uploaded photos are permanently deleted from our file storage as well as from the database.
 - **A client account:** your sign-in, your email address, your connections to your providers, the updates they have shared with you, and everything you saved in your account (your payment apps, your Wallet and the names you gave your places) are permanently deleted from our database. Your cards and bank accounts are removed from Stripe first, including the copies on your providers' Stripe accounts. Your providers keep their own records of the work they did for you; those records are theirs and are covered by the provider sections of this policy.
+
+If you asked for emails about Go-Kart Hippo on our website, we keep your address and answers until you unsubscribe, and then only your email address, marked as unsubscribed, so that we never email you again.
 
 Backups containing your data are rotated within the timeframe specified by our hosting provider's policies.
 
